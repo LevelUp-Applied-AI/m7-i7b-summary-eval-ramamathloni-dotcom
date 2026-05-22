@@ -27,6 +27,18 @@ The pipeline executed fully deterministic beam search (`do_sample=False`, `num_b
 ## Production Execution & Re-Run Command
 
 Since the local environment does not have native `make` binaries installed, the full data pipeline can be executed and verified directly using Python from the root directory of the active virtual environment:
+# Module 7 Week B — Integration Task: Summarization & Integrated Evaluation Report
+
+This is the starter repo for the Module 7 Week B Integration Task. **The integrated evaluation report you produce here is the M7 deliverable.**
+
+The full integration guide is at <a href="https://levelup-applied-ai.github.io/aispire-14005-pages/modules/module-7/496c1c2b" target="_blank">the integration guide page</a> — read it first.
+
+## Quick start
+
+```bash
+pip install -r requirements.txt
+make summarize    # runs full pipeline; first run downloads ~250 MB
 
 ```bash
 python summarize.py
+
